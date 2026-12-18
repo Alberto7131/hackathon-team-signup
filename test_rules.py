@@ -20,7 +20,7 @@ LIMIT_CASES = [
 SPECIAL_CASES = [
     (3, 5, "active"),  # example: team still has enough members
     (2, 23, "waiting"),  # TC3 just before the special rule: 23 hours after the drop, still waiting
-    # add TC3 and TC4 here, one per line
+    (2, 24, "cancelled"),  # TC4 exactly at the special rule: 24 hours are over, team cancelled
 ]
 
 
