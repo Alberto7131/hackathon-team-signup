@@ -13,7 +13,7 @@ from rules import can_register, team_status
 LIMIT_CASES = [
     (4, True, 72, True),  # example: normal team
     (3, True, 48, True),  # TC1 edge: smallest team, sign-up closes exactly 48 hours before
-    # add TC1 and TC2 here, one per line
+    (3, True, 47, False),  # TC2 just past the edge: 47 hours before, sign-up is closed
 ]
 
 # team_status(members, hours_since_drop)  ->  "active", "waiting" or "cancelled"
